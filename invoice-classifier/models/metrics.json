@@ -1,0 +1,140 @@
+{
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "C": 5.0,
+    "solver": "lbfgs"
+  },
+  "cv_accuracy": 0.995,
+  "test_accuracy": 1.0,
+  "test_accuracy_pct": 100.0,
+  "cv_results": {
+    "Logistic Regression": {
+      "mean": 0.995,
+      "std": 0.01
+    },
+    "LinearSVC": {
+      "mean": 0.995,
+      "std": 0.01
+    },
+    "Random Forest": {
+      "mean": 0.9875,
+      "std": 0.016298
+    },
+    "Gradient Boosting": {
+      "mean": 0.9875,
+      "std": 0.016298
+    }
+  },
+  "classification_report": {
+    "Cloud/Software": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "Inventory": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "Logistics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "Office Supplies": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "Travel": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "Utilities": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      31,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      33,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      33,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      34
+    ]
+  ],
+  "labels": [
+    "Cloud/Software",
+    "Inventory",
+    "Logistics",
+    "Office Supplies",
+    "Travel",
+    "Utilities"
+  ],
+  "n_train": 800,
+  "n_test": 200,
+  "vocab_size": 4195
+}

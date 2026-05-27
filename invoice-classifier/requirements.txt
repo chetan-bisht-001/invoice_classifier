@@ -1,0 +1,24 @@
+# Invoice Expense Classifier - Python dependencies
+# Install with: pip install -r requirements.txt
+
+# API framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Data & ML
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# Validation
+pydantic==2.8.2
+
+# Visualizations and GUI
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Testing
+pytest==8.3.2
+httpx==0.27.2         # Required by FastAPI TestClient
+
