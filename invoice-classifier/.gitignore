@@ -36,3 +36,5 @@ coverage.xml
 # Environment variables
 .env
 .env.*
+models/ 
+*.pkl
